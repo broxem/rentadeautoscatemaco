@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario Cliente</title>
+  <link rel="stylesheet" href="formulario.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Catemaco Motor</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="autos.html">Autos</a>
+      <a href="direccion.html">Catemaco</a>
+      <a href="formulario.html" class="active">Formulario</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-hero">
+      <div>
+        <span>Cliente nuevo</span>
+        <h1>Déjanos tus datos y te contactamos</h1>
+        <p>Comparte tu información para que podamos ofrecerte el auto y servicio que mejor te convenga.</p>
+      </div>
+    </section>
+
+    <section class="form-wrapper">
+      <form action="#" class="client-form">
+        <div class="field-group">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+        </div>
+        <div class="field-grid">
+          <div class="field-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required />
+          </div>
+          <div class="field-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" required />
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field-group">
+            <label for="visit-date">Fecha de visita</label>
+            <input type="date" id="visit-date" name="visit-date" required />
+          </div>
+          <div class="field-group">
+            <label for="model">Modelo preferido</label>
+            <select id="model" name="model" required>
+              <option value="">Selecciona un modelo</option>
+              <option value="suv">SUV Explorer</option>
+              <option value="coupe">Coupe Sport</option>
+              <option value="compacto">Compacto Eco</option>
+              <option value="pickup">Pick-up Adventure</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="message">Mensaje adicional</label>
+          <textarea id="message" name="message" rows="5" placeholder="Cuéntanos qué buscas"></textarea>
+        </div>
+        <button type="submit" class="button primary">Enviar solicitud</button>
+      </form>
+    </section>
+
+    <section class="info-panel">
+      <div>
+        <h2>¿Por qué elegir Catemaco Motor?</h2>
+        <p>Atención personalizada, vehículos listos para viajar y asesoría clara. Tenemos un proceso sencillo para que tu experiencia sea agradable desde el primer contacto.</p>
+      </div>
+      <div class="stats">
+        <div>
+          <strong>4</strong>
+          <span>Modelos destacados</span>
+        </div>
+        <div>
+          <strong>100%</strong>
+          <span>Atención rápida</span>
+        </div>
+        <div>
+          <strong>+25</strong>
+          <span>Clientes satisfechos</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Catemaco Motor | Registrar cliente es el primer paso para una experiencia confiable y profesional.</p>
+  </footer>
+</body>
+</html>
